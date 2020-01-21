@@ -128,8 +128,8 @@ This is a more advanced example of how to use headings and links with the `Alert
     <ChildContent>
         This is the body of the alert with a few links.
         <ul>
-            <li><AlertLink href="https://github.com/MikaBerglund/Blazor-Bootstrap" target="_blank">Blazor Bootstrap</AlertLink></li>
-            <li><AlertLink href="https://github.com/MikaBerglund/Blazor-Bootstrap/wiki" target="_blank">Blazor Bootstrap Wiki</AlertLink></li>
+            <li><AlertLink href="https://github.com/Blazorade/Blazorade-Bootstrap" target="_blank">Blazorade Bootstrap</AlertLink></li>
+            <li><AlertLink href="https://github.com/Blazorade/Blazorade-Bootstrap/wiki" target="_blank">Blazorade Bootstrap Wiki</AlertLink></li>
         </ul>
     </ChildContent>
 </Alert>

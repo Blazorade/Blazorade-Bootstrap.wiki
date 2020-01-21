@@ -1,7 +1,7 @@
 Release Notes v1.0
 ==================
 
-The first public release of Blazor Bootstrap component library.
+The first public release of Blazorade Bootstrap component library.
 
 
 Schedule
@@ -76,4 +76,4 @@ Layout Utilities
 Nuget
 -------
 
-The Blazor Bootstrap component library will be published to [Nuget](https://www.nuget.org/packages/BlazorBootstrap.Components/) for easy use in your applications.
+The Blazorade Bootstrap component library will be published to [Nuget](https://www.nuget.org/packages/Blazorade.Bootstrap.Components/) for easy use in your applications.

@@ -1,7 +1,7 @@
 BootstrapComponentBase Class
 ============================
 
-The `BootstrapComponentBase` class is the base class for all Bootstrap components in **Blazor Bootstrap**.
+The `BootstrapComponentBase` class is the base class for all Bootstrap components in **Blazorade Bootstrap**.
 
 
 Parameters

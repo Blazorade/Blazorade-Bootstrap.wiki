@@ -44,7 +44,7 @@ Adding a brand image to the Navbar component.
 You can set the breakpoint at which the Navbar expands from a collapsed, mobile friendly menu to a full navigation menu. The options available are defined in the [`NavbarExpandBreakpoint`](NavbarExpandBreakpoint) enumeration.
 
 ``` HTML
-<Navbar BrandText="Blazor Bootstrap" ExpandAt="NavbarExpandBreakpoint.SM">
+<Navbar BrandText="Blazorade Bootstrap" ExpandAt="NavbarExpandBreakpoint.SM">
 </Navbar>
 
 ```
@@ -108,7 +108,7 @@ The `NavbarNav` component also supports the menu items to be specified in the `I
     };
 }
 
-<Navbar BrandText="Blazor Bootstrap">
+<Navbar BrandText="Blazorade Bootstrap">
     <NavbarNav Items="@this.items" />
 </Navbar>
 

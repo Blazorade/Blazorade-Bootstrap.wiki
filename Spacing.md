@@ -1,7 +1,7 @@
 Spacing
 =======
 
-All components defined in Blazor Bootstrap support a common set of shorthand functionality for defining spacing for components as margins and paddings.
+All components defined in Blazorade Bootstrap support a common set of shorthand functionality for defining spacing for components as margins and paddings.
 
 Bootstrap defines 7 different values for different sizes of spacing, as you can see from the [Bootstrap documentation](https://getbootstrap.com/docs/4.4/utilities/spacing/#notation).
 
@@ -15,7 +15,7 @@ These values are defined in the [`Spacing`](https://github.com/MikaBerglund/Blaz
 - `Four`
 - `Five`
 
-This enumeration is used in the `Margin`, `MarginTop`, `MarginRight`, `MarginBottom`, `MarginLeft`, `MarginX`, `MarginY`, `Padding`, `PaddingTop`, `PaddingRight`, `PaddingBottom`, `PaddingLeft`, `PaddingX` and `PaddingY` parameters. Since they are all defined in the [`BootstrapComponentBase`](BootstrapComponentBase), they are available to all components defined by Blazor Bootstrap, since all Blazor Bootstrap components inherit from this base class, either directly or indirectly.
+This enumeration is used in the `Margin`, `MarginTop`, `MarginRight`, `MarginBottom`, `MarginLeft`, `MarginX`, `MarginY`, `Padding`, `PaddingTop`, `PaddingRight`, `PaddingBottom`, `PaddingLeft`, `PaddingX` and `PaddingY` parameters. Since they are all defined in the [`BootstrapComponentBase`](BootstrapComponentBase), they are available to all components defined by Blazorade Bootstrap, since all Blazorade Bootstrap components inherit from this base class, either directly or indirectly.
 
 
 Examples

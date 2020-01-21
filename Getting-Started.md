@@ -1,14 +1,14 @@
-Getting Started With Blazor Bootstrap
-=====================================
+Getting Started With Blazorade Bootstrap
+========================================
 
 To get started, you first need to set up your development environment for Blazor applications. Refer to [this documentation](https://docs.microsoft.com/en-us/aspnet/core/blazor/get-started) from Microsoft to learn more.
 
-When you have your standard Blazor application created, there are a few things you need to do to get Blazor Bootstrap up and running.
+When you have your standard Blazor application created, there are a few things you need to do to get Blazorade Bootstrap up and running.
 
 
-Add Reference to Blazor Bootstrap
----------------------------------
-Blazor Bootstrap is [available on Nuget](https://www.nuget.org/packages/BlazorBootstrap.Components/), so you you can simply add a reference to it in Visual Studio, or [use the dotnet CLI](https://docs.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli) to do the same.
+Add Reference to Blazorade Bootstrap
+------------------------------------
+Blazorade Bootstrap is [available on Nuget](https://www.nuget.org/packages/Blazorade.Bootstrap.Components/), so you you can simply add a reference to it in Visual Studio, or [use the dotnet CLI](https://docs.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli) to do the same.
 
 
 Configure Bootstrap
@@ -36,12 +36,12 @@ Many of Bootstrap's components require JavaScript in order to work properly, so 
 ```
 
 
-Blazor Bootstrap Scripts
-------------------------
-Blazor Bootstrap comes with a JavaScript file that its components use to communicate with the Bootstrap JavaScript implementations. Add the following script after the scripts you added above.
+Blazorade Bootstrap Scripts
+---------------------------
+Blazorade Bootstrap comes with a JavaScript file that its components use to communicate with the Bootstrap JavaScript implementations. Add the following script after the scripts you added above.
 
 ``` HTML
-    <script src="_content/BlazorBootstrap.Components/bbs.js"></script>
+    <script src="_content/Blazorade.Bootstrap.Components/bbs.js"></script>
     
 ```
 
