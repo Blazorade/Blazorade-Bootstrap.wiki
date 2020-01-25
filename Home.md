@@ -19,3 +19,9 @@ The [Design Principles](Design-Principles) section outlines the principles that 
 Getting Started
 ---------------
 Consult the [Getting Started](Getting-Started) section for details on how to get going with Blazorade Bootstrap in your Blazor application.
+
+
+Available on Nuget
+------------------
+
+The latest version Blazorade Bootstrap is always available on [Nuget](https://www.nuget.org/packages/Blazorade.Bootstrap.Components), to make it as easy as possible to get you started.
