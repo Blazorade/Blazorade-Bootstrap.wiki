@@ -89,7 +89,7 @@ If you only want to show a deck of images, you can use the `ImageUrls` property.
 
 
 ### Adding Captions to Images
-In addition to only images, you can specify captions that are shown over your images.
+In addition to only images, you can specify captions that are shown over your images. This sample also uses the [`CarouselItem`](CarouselItem) component.
 
 ``` HTML
 <Carousel Interval="2000">
