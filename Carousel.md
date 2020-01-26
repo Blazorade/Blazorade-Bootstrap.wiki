@@ -108,6 +108,31 @@ In addition to only images, you can specify captions that are shown over your im
 ```
 
 
+### Responding to Events
+This code demonstrates how you can respond to the events that the `Carousel` component exposes. The two event hanlders below just show you how you can do a synchronous or asynchronous event handler. Choose which suits you best.
+
+``` HTML
+
+@code {
+    public void DoStuff(CarouselSlideEventArgs e)
+    {
+        // Do stuff here
+    }
+
+    public async Task DoStuffAsync(CarouselSlideEventArgs e)
+    {
+        // Do stuff here
+    }
+}
+
+<Carousel
+    OnSlide="(e) => { DoStuff(e); }"
+    OnSlid="async (e) => { await DoStuffAsync(e); }"
+/>
+
+```
+
+
 ### Custom Content
 The sample below shows you how you can add just about any content to your carousel. This sample uses the [`Jumbotron`](Jumbotron) and [`Card`](Card) components.
 
