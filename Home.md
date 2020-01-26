@@ -8,8 +8,6 @@ Live Demo
 ---------
 A live demo containing all of the components in Blazorade Bootstrap is available as a WebAssembly version at https://blazorade.github.io/Blazorade-Bootstrap/.
 
-> The location of the live demo will move to be hosted within the new repository.
-
 
 Design Principles
 -----------------
