@@ -4,6 +4,11 @@ BootstrapComponentBase Class
 The `BootstrapComponentBase` class is the base class for all Bootstrap components in **Blazorade Bootstrap**.
 
 
+Inheritance
+-----------
+`BootstrapComponentBase` : [`BlazoradeComponentBase`](https://github.com/Blazorade/Blazorade-Core/wiki/BlazoradeComponentBase)
+
+
 Parameters
 ----------
 This class exposes the following public parameter properties.
@@ -31,11 +36,3 @@ This class exposes the following public parameter properties.
 |Shadow|[ShadowSize?](Shadows)|Different shadow sizes for the component.|
 |IsStretchedLinkContainer|bool|Specifies whether the component is a container for stretched links. If this component contains a [`Link`](Link) child component with the `IsStretched` property set to `true`, then this entire container is clickable, and not just the child link.|
 
-
-Template Parameters
--------------------
-This class exposes the following template parameters.
-
-|Name|Type|Description|
-|----|----|-----------|
-|ChildContent|[RenderFragment](https://docs.microsoft.com/en-gb/dotnet/api/microsoft.aspnetcore.components.renderfragment)|Enables child content for the component.|
