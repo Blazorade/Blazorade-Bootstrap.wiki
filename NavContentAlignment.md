@@ -1,9 +1,8 @@
-NavContentAlignment Enumeration
-===============================
+ContentAlignment Enumeration
+============================
 
-Defines different options for content alignment in [`Nav`](Nav) components. The following values are defined.
+Defines different options for content alignment in various components. The following values are defined.
 
-- `Left` - The default. Items will be left aligned.
-- `Center` - Items will be centered.
-- `Right` - Items will be right-aligned.
-- 
+- `Left` - Content will be left aligned.
+- `Center` - Content will be centered.
+- `Right` - Content will be right-aligned.

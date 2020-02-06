@@ -8,7 +8,7 @@ Parameters
 ----------
 |Name|Type|Description|
 |----|----|-----------|
-|ContentAlignment|[NavContentAlignment](NavContentAlignment)?|Allows you to specify how the content of the `Nav` is aligned. The default is `null`, which results in left alignment.|
+|ContentAlignment|[ContentAlignment](ContentAlignment)?|Allows you to specify how the content of the `Nav` is aligned. The default is `null`, which results in left alignment.|
 
 
 Examples
