@@ -39,6 +39,7 @@ The release will include the following components.
 - [Navbar](Navbar)
 - [Pagination](Pagination)
 - [Paragraph](Paragraph)
+- [Progress](Progress)
 - [Spinner](Spinner)
 - [Toast](Toast)
 
