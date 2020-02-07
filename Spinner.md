@@ -9,6 +9,7 @@ Parameters
 
 |Name|Type|Description|
 |----|----|-----------|
+|ContentAlignment|[ContentAlignment?](ContentAlignment)|Specifies how to align child content in your spinner.|
 |Size|[SpinnerSize](SpinnerSize)|The size of the spinner. Defaults to [`SpinnerSize.Normal`](SpinnerSize).|
 |Type|[SpinnerType](SpinnerType)|The type of spinner. Defaults to [`SpinnerType.Border`](SpinnerType).|
 
@@ -22,13 +23,53 @@ The Spinner component extends the [`ColoredBootstrapComponentBase`](ColoredBoots
 Examples
 --------
 
-### Defining sizes
-Shows you how you can create spinners with different sizes.
+### Size and type
+Shows you how you can create spinners with different sizes and types.
 
 ``` HTML
 
-<Spinner Size="SpinnerSize.Normal" />
-<Spinner Size="SpinnerSize.Small" />
+<Spinner Size="SpinnerSize.Normal" Type="SpinnerType.Border" />
+<Spinner Size="SpinnerSize.Normal" Type="SpinnerType.Grow" />
+
+<Spinner Size="SpinnerSize.Small" Type="SpinnerType.Border" />
+<Spinner Size="SpinnerSize.Small" Type="SpinnerType.Grow" />
 
 ```
 
+### Working with content
+Shows you how to add content to your spinner.
+
+``` HTML
+
+<Spinner ContentAlignment="ContentAlignment.Left">
+    Loading... (left aligned)
+</Spinner>
+<Spinner ContentAlignment="ContentAlignment.Right">
+    Loading... (right aligned)
+</Spinner>
+
+```
+
+### Inside other components
+Shows how to use the spinner with other components.
+
+``` HTML
+
+@code {
+    bool saving;
+}
+
+<Button
+    Color="NamedColor.Primary"
+    IsDisabled="@this.saving"
+    OnClicked="() => this.saving = true">
+    @if(this.saving)
+    {
+        <Spinner
+            Size="SpinnerSize.Small"
+            MarginRight="Spacing.Three" />
+    }
+    <span>Save</span>
+</Button>
+
+```
