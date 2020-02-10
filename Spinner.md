@@ -36,6 +36,24 @@ Shows you how you can create spinners with different sizes and types.
 
 ```
 
+
+### Colours
+You can use the standard Bootstrap colours with your spinners.
+
+``` HTML
+
+<Spinner Color="NamedColor.Primary" />
+<Spinner Color="NamedColor.Secondary" />
+<Spinner Color="NamedColor.Success" />
+<Spinner Color="NamedColor.Danger" />
+<Spinner Color="NamedColor.Warning" />
+<Spinner Color="NamedColor.Info" />
+<Spinner Color="NamedColor.Light" />
+<Spinner Color="NamedColor.Dark" />
+
+```
+
+
 ### Working with content
 Shows you how to add content to your spinner.
 
@@ -50,8 +68,9 @@ Shows you how to add content to your spinner.
 
 ```
 
-### Inside other components
-Shows how to use the spinner with other components.
+
+### With buttons
+Shows how to use the spinner inside of a [`Button`](Button) component.
 
 ``` HTML
 
@@ -67,7 +86,7 @@ Shows how to use the spinner with other components.
     {
         <Spinner
             Size="SpinnerSize.Small"
-            MarginRight="Spacing.Three" />
+            MarginRight="Spacing.One" />
     }
     <span>Save</span>
 </Button>
