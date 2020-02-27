@@ -8,6 +8,7 @@ Planned Releases
 The following upcoming releases for Blazorade Bootstrap have been defined.
 
 - [v1.0](Release-v1.0) - 2020/Q1
+- [v1.1](Release-v1.1) - 2020/Q2
 
 
 Releases Before v1.0
