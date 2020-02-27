@@ -56,11 +56,11 @@ The following list provides an overview of the general features supported by all
 
 
 Layout Components
-----------------------
+-----------------
 
-- [Container](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Container)
-- [Row](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Row)
-- [Col](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Col)
+- [Container](Container)
+- [Row](Row)
+- [Col](Col)
 
 The components that support the [Bootstrap Grid](https://getbootstrap.com/docs/4.4/layout/grid/) will only support the default 12 column grid.
 
@@ -68,11 +68,11 @@ The components that support the [Bootstrap Grid](https://getbootstrap.com/docs/4
 Layout Utilities
 ----------------
 
-- [Named colours](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/NamedColor) for text colour, background colour and border colour in the [BootstrapComponentBase](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/BootstrapComponentBase) and additional component theming in the [ColoredBootstrapComponentBase](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/ColoredBootstrapComponentBase)
-- [Spacing](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Spacing) for margins and paddings.
-- [Sizing](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Sizing)
-- [Shadows](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Shadows)
-- Stretched link with the `IsStretched` parameter on the [Anchor](https://github.com/MikaBerglund/Blazor-Bootstrap/wiki/Anchor) component.
+- [Named colours](NamedColor) for text colour, background colour and border colour in the [BootstrapComponentBase](BootstrapComponentBase) and additional component theming in the [ColoredBootstrapComponentBase](ColoredBootstrapComponentBase)
+- [Spacing](Spacing) for margins and paddings.
+- [Sizing](Sizing)
+- [Shadows](Shadows)
+- Stretched link with the `IsStretched` parameter on the [Anchor](Anchor) component.
 
 Nuget
 -------
