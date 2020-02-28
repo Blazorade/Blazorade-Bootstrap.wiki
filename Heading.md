@@ -4,6 +4,11 @@ Heading Component
 The [`Heading`](https://getbootstrap.com/docs/4.4/content/typography/#headings) component shows different levels of headings.
 
 
+Inheritance
+-----------
+`Heading` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

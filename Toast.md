@@ -4,6 +4,11 @@ Toast Component
 The [`Toast`](https://getbootstrap.com/docs/4.4/components/toasts/) component is used to push notifications to your visitor as a lighweight and customizable alert message.
 
 
+Inheritance
+-----------
+`Toast` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

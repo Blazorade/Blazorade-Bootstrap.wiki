@@ -4,6 +4,11 @@ Navbar Component
 The [Navbar component](https://getbootstrap.com/docs/4.4/components/navbar/) is used to produce a responsive navigation header with built-in support for collapsing.
 
 
+Inheritance
+-----------
+`Navbar` : [BootstrapComponentBase](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

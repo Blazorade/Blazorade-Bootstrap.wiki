@@ -4,6 +4,11 @@ Nav Component
 The Nav component provides a simple way to build navigation elements.
 
 
+Inheritance
+-----------
+`Nav` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

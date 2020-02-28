@@ -6,7 +6,6 @@ Represents an item in a [`ListGroup`](ListGroup) component.
 
 Inheritance
 -----------
-
 `ListGroupItem` : [`ColoredBootstrapComponentBase`](ColoredBootstrapComponentBase)
 
 

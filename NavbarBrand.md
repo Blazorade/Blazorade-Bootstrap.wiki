@@ -4,6 +4,11 @@ NavbarBrand Component
 The [`NavbarBrand`](https://getbootstrap.com/docs/4.4/components/navbar/#brand) component is used to create the brand section of a [`Navbar`](Navbar) component. This section usually displays the name of the application or site, with an additional logo. The brand also normally works as a link to the front page of the site or application.
 
 
+Inheritance
+-----------
+`NavbarBrand` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|
