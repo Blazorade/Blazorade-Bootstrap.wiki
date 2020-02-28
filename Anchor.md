@@ -4,6 +4,12 @@ Anchor Component
 The `Anchor` component is used to create a link.
 
 
+Inheritance
+-----------
+
+`Anchor` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

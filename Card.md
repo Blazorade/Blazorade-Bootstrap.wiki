@@ -4,6 +4,11 @@ Card Component
 The [Card component](https://getbootstrap.com/docs/4.4/components/card/) is a flexible container with lots of variants.
 
 
+Inheritance
+-----------
+`Card` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|
@@ -25,6 +30,22 @@ Parameters
 |TextTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the text is rendered. The context for the template is a string containing the text specified in `Text`.|
 |Title|string|The title of the Card.|
 |TitleTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the title is rendered. The context for the template is a string containing the title specified in `Title`. Consider also using the [CardTitle](CardTitle) component.|
+
+
+Related Components
+------------------
+The following components are typically used with a `Card`.
+
+- [CardBody](CardBody)
+- [CardContent](CardContent)
+- [CardFooter](CardFooter)
+- [CardGroup](CardGroup)
+- [CardHeader](CardHeader)
+- [CardImage](CardImage)
+- [CardLink](CardLink)
+- [CardSubtitle](CardSubtitle)
+- [CardText](CardText)
+- [CardTitle](CardTitle)
 
 
 Examples
@@ -154,18 +175,3 @@ Cards can be arranged in columns too. Cards in columns are ordered from top to b
 </CardGroup>
 
 ```
-
-Related Components
-------------------
-The following components are typically used with a `Card`.
-
-- [CardBody](CardBody)
-- [CardFooter](CardFooter)
-- [CardGroup](CardGroup)
-- [CardHeader](CardHeader)
-- [CardImage](CardImage)
-- [CardLink](CardLink)
-- [CardSubtitle](CardSubtitle)
-- [CardText](CardText)
-- [CardTitle](CardTitle)
-

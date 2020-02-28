@@ -4,6 +4,11 @@ Badge Component
 The [Badge component](https://getbootstrap.com/docs/4.4/components/badge/) is used to add counts and labels to other components.
 
 
+Inheritance
+-----------
+`Badge` : [`ColoredBootstrapComponentBase`](ColoredBootstrapComponentBase)
+
+
 Parameters
 ----------
 The `Badge` component exposes the following public parameters.

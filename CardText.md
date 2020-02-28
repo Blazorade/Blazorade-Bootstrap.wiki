@@ -1,4 +1,2 @@
 CardText Component
 ==================
-
-CardText

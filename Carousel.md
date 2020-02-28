@@ -4,6 +4,11 @@ Carousel Component
 A slideshow component for cycling through elements with virtually any kind of content.
 
 
+Inheritance
+-----------
+`Carousel` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 

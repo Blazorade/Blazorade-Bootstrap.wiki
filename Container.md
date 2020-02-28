@@ -4,6 +4,11 @@ Container Component
 The [`Container`](https://getbootstrap.com/docs/4.4/layout/overview/#containers) component is the foundation for many layout configurations in Bootstrap.
 
 
+Inheritance
+-----------
+`Container` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

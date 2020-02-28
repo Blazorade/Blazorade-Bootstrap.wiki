@@ -4,6 +4,11 @@ Collapse Component
 The [`Collapse`](https://getbootstrap.com/docs/4.4/components/collapse/) component is used to toggle the visibility of content.
 
 
+Inheritance
+-----------
+`Collapse` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Methods
 -------
 |Name|Desription|

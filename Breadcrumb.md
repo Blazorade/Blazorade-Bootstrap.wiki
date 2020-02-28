@@ -4,6 +4,11 @@ Breadcrumb Component
 The [Breadcrumb component](https://getbootstrap.com/docs/4.4/components/breadcrumb/) visualizes the current page in a navigational hierarchy.
 
 
+Inheritance
+-----------
+`Breadcrumb` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

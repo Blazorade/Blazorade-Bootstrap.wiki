@@ -4,6 +4,11 @@ CardBody Component
 The `CardBody` component is primarily used by the [`Card`](Card) component to render the body of a Card. You can also use it when customizing your Card components.
 
 
+Inheritance
+-----------
+`CardBody` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

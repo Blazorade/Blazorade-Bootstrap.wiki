@@ -4,6 +4,11 @@ CarouselItem Component
 The CarouselItem component is used to produce one slide for a [`Carousel`](Carousel) component.
 
 
+Inheritance
+-----------
+`CarouselItem` : [`BootstrapComponentBase`](BootstrapComponentBase)
+
+
 Parameters
 ----------
 

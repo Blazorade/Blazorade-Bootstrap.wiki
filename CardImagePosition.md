@@ -5,5 +5,6 @@ Specifies constants for different positions for an image on a [Card](Card) compo
 
 - `Top` - The image will be positioned at the top of the Card.
 - `Bottom` - The image will be positioned at the bottom of the Card.
+- `Left` - The image will be positioned to the left of the Card.
+- `Right` - The image will be positioned to the right of the Card.
 - `Overlay` - The image will span the card, and the body will be overlayed over the image.
-

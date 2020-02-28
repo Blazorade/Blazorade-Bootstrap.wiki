@@ -6,6 +6,11 @@ The [Button component](https://getbootstrap.com/docs/4.4/components/buttons/) in
 See also [`ButtonGroup`](ButtonGroup) and [`ButtonToolbar`](ButtonToolbar) for variations on grouping `Button` components.
 
 
+Inheritance
+-----------
+`Button` : [`ColoredBootstrapComponentBase`](ColoredBootstrapComponentBase)
+
+
 Parameters
 ----------
 |Name|Type|Description|

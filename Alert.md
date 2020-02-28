@@ -4,6 +4,12 @@ Alert Component
 The [Alert component](https://getbootstrap.com/docs/4.4/components/alerts/) is used to provide feedback messages, typically in response to user actions.
 
 
+Inheritance
+-----------
+
+`Alert` : [`ColoredBootstrapComponentBase`](ColoredBootstrapComponentBase)
+
+
 Parameters
 ----------
 The `Alert` component exposes the following public parameters.
