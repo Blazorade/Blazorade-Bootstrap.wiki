@@ -16,7 +16,7 @@ Parameters
 |----|----|-----------|
 |AutoStart|bool|Specifies whether the carousel should start automatically when loaded.|
 |ImageUrls|string[]|An array of URLs pointing to images to show in the carousel.|
-|Interval|int|The number of milliseconds each slide should be shown.|
+|Interval|int|The number of milliseconds each slide should be shown. The default is 5000ms.|
 |ShowControls|bool|Specifies whether to show to controls on the carousel that allows the user to navigate to the next or previous slide.|
 |ShowIndicators|bool|Specifies whether to show an indicator for each slide.|
 |TransitionType|[CarouselTransitionType](CarouselTransitionType)|Specifies how to transition from one slide to the other. The default is `CarouselTransitionType.Slide`.|
