@@ -33,7 +33,7 @@ Contents
   - [Spinner](Spinner)
   - [Toast](Toast)
 - Layout Components
-  - [Col](Col)
+  - [Column](Column)
   - [Container](Container)
   - [Row](Row)
 - Generic Elements

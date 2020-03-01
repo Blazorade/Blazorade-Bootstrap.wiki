@@ -12,5 +12,5 @@ Inheritance
 Related Components
 ------------------
 The following components are typically used with the `Row` component.
-- [Col](Col)
+- [Column](Column)
 - [Container](Container)

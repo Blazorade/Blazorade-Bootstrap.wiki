@@ -20,7 +20,7 @@ Related Components
 ------------------
 The following components are typically used with the `Container` component.
 - [Row](Row)
-- [Col](Col)
+- [Column](Column)
 
 
 Examples
