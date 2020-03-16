@@ -41,7 +41,7 @@ Blazorade Bootstrap Scripts
 Blazorade Bootstrap comes with a JavaScript file that its components use to communicate with the Bootstrap JavaScript implementations. Add the following script after the scripts you added above.
 
 ``` HTML
-    <script src="_content/Blazorade.Bootstrap.Components/bbs.js"></script>
+<script src="_content/Blazorade.Bootstrap.Components/bbs.js"></script>
     
 ```
 
