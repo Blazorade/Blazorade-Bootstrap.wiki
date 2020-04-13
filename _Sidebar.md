@@ -32,6 +32,8 @@ Contents
   - [Span](Span)
   - [Spinner](Spinner)
   - [Toast](Toast)
+- Content
+  - [Typography](Typography)
 - Layout Components
   - [Column](Column)
   - [Container](Container)
