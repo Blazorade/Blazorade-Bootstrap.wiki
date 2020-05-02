@@ -1,7 +1,7 @@
 Blazorade Bootstrap
 ===================
 
-[**Blazorade Bootstrap**](https://github.com/Blazorade/Blazorade-Bootstrap) defines [Bootstrap components](https://getbootstrap.com/docs/4.4/components/) as [Razor components](https://docs.microsoft.com/en-us/aspnet/core/blazor/components) that are designed to be used in [Blazor applications](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor). These components make it easier to leverage *Bootstrap* in your *Blazor* applications.
+[**Blazorade Bootstrap**](https://github.com/Blazorade/Blazorade-Bootstrap) defines [Bootstrap components](https://getbootstrap.com/docs/4.4/components/) as [Razor components](https://docs.microsoft.com/en-us/aspnet/core/blazor/components) that are designed to be used in [Blazor applications](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor). These components make it easier to leverage *Bootstrap* in your *Blazor* applications. Blazorade Bootstrap works with both Blazor WebAssembly and Blazor Server.
 
 
 Live Demo
