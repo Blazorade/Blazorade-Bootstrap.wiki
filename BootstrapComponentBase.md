@@ -33,6 +33,8 @@ This class exposes the following public parameter properties.
 |PaddingLeft|[Spacing?](Spacing)|The left padding of the component.|
 |PaddingX|[Spacing?](Spacing)|The left and right padding of the component.|
 |PaddingY|[Spacing?](Spacing)|The top and bottom padding of the component.|
+|Height|[Size?](Size)|The height of the component.|
+|Width|[Size?](Size)|The width of the component.|
 |Shadow|[ShadowSize?](Shadows)|Different shadow sizes for the component.|
 |IsStretchedLinkContainer|bool|Specifies whether the component is a container for stretched links. If this component contains a [`Link`](Link) child component with the `IsStretched` property set to `true`, then this entire container is clickable, and not just the child link.|
 
