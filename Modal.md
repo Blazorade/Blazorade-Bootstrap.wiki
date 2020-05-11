@@ -13,11 +13,24 @@ Parameters
 ----------
 |Name|Type|Description|
 |----|----|-----------|
+|Backdrop|[`Backdrop?`](Backdrop)|Specifies adjustments for the modal backdrop.|
 |Body|string|The body text to show in the body area of the dialog.|
 |BodyTemplate|RenderFragment&lt;string&gt;|Allows you to fully customize the body of the dialog. Consider using [`ModalBody`](ModalBody) as a wrapper for your custom content. See samples below.|
 |FooterTemplate|RenderFragment|Allows you to specify content for the footer of your dialog. Consider using [`ModalFooter`](ModalFooter) as wrapper for your footer content. See samples below.|
 |Header|string|The header text to show in the header section of the dialog.|
 |HeaderTemplate|RenderFragment&lt;string&gt;|Allows you to customize the header of your dialog. Consider using the [`ModalHeader`](ModalHeader) and [`CloseModalButton`](CloseModalButton) components when customizing the header. See samples below.|
+
+
+Events
+------
+
+|Name|Description|
+|----|-----------|
+|OnHide|Fires when the modal is beginning to hide.|
+|OnHidden|Fires when the modal has been hidden.|
+|OnHidePrevented|Fires when hiding the modal has been prevented.|
+|OnShow|Fires when the modal is beginning to show.|
+|OnShown|Fires when the modal has been shown.|
 
 
 Examples
