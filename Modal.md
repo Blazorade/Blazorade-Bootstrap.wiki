@@ -63,7 +63,7 @@ You can customize the contents of the header section of the modal dialog with th
             <Heading Level="HeadingLevel.H1" Display="HeadingDisplay.Display1">
                 @context
             </Heading>
-            <CloseModalButton />
+            <ModalCloseIcon />
         </ModalHeader>
     </HeaderTemplate>
 </Modal>
